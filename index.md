@@ -1,6 +1,6 @@
 # CozyKeyboard Privacy Policy
 
-Last updated: November 27, 2026
+Last updated: December 15, 2026
 
 ## The short version
 
@@ -12,15 +12,15 @@ When you translate with an AI engine you connected (for example Claude, ChatGPT,
 
 Nothing is sent when you use Apple AI or offline translation. Those run on your iPhone.
 
-Text is sent only for translation: when you pause typing in an ordinary text field, when you tap the translate button, or when you tap the clipboard button to translate copied text. Automatic translation is off in fields for email addresses, web addresses, numbers, codes, logins, and other autofill details. iOS always uses Apple's keyboard for password fields.
+Text is sent only to translate it or to fix its typos: when you pause typing in an ordinary text field, when you tap the translate button, when you tap the clipboard button to translate copied text, or when you tap the wand button to fix typos. Typo fixing uses the same engine as translation and is off in the same fields. Word suggestions while you type come from the dictionary on your iPhone, the contact names and text replacements iOS gives the keyboard, and words you typed before. They send nothing. Automatic translation is off in fields for email addresses, web addresses, numbers, codes, logins, and other autofill details. iOS always uses Apple's keyboard for password fields.
 
 ## Dictation
 
-The 🎤 below the keyboard is iOS's own dictation. CozyKeyboard does not use the microphone and never receives audio. Apple handles dictation under its own privacy policy.
+The 🎤 that some iPhones show below the keyboard is iOS's own dictation. CozyKeyboard does not use the microphone and never receives audio. Apple handles dictation under its own privacy policy.
 
 ## What stays on your iPhone
 
-Your API keys are kept in the iOS Keychain on this device. Your settings and your recently used emoji are kept in the app's storage. What you type is never written to storage or to logs. Translations are remembered only in memory while the keyboard is open.
+Your API keys are kept in the iOS Keychain on this device. Your settings and your recently used emoji are kept in the app's storage. What you type is never written to storage or to logs, with one exception: to suggest words, the keyboard keeps up to 3,000 single words you typed in ordinary text fields, with how often you used them, in the iOS Keychain on this device. It keeps no sentences, nothing from fields where automatic translation is off, and sends them nowhere. Reset Learned Words in Settings deletes them. Translations are remembered only in memory while the keyboard is open.
 
 ## Full Access
 
